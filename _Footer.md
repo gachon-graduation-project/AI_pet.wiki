@@ -1,6 +1,3 @@
-### Conference record
-
-
 # :dog: Personalized AI PET :cat:
 
 
@@ -57,6 +54,9 @@ So we pre-train and build an initial model. Then we build the underlying model a
 
 ## Schedule 
 ![image](https://github.com/gachon-graduation-project/AI_pet/assets/105128163/cf40736a-eeeb-4be7-8b69-2e051dcca397)
+
+### Conference record
+> 3.22
 
 ## Member :runner:
 |학번|이름| Email|
