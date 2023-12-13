@@ -1,4 +1,4 @@
-# :dog: Personalized AI PET :cat:
+# Personalized AI PET 
 
 
 ## Our goal 💡
@@ -59,8 +59,8 @@ So we pre-train and build an initial model. Then we build the underlying model a
 ## Member :runner:
 |학번|이름| Email|
 |------|---|----|
-|202033312|Kim Yeji|whitekuj02@naver.com|
-|202135744|Kim Uijin|yejikim001120@gmail.com|
+|202033312|Kim Yeji|yejikim001120@gmail.com|
+|202135744|Kim Uijin|whitekuj02@gachon.ac.kr|
 |202135771|Park Jonghyun|hynmail@naver.com|
 |202135826|Jang Heejin|heejin00628@gmail.com|
 |202139848|Kang Minjae|min4061801@naver.com|
