@@ -1,3 +1,159 @@
-# Personalized AI Pet 
+# Personalized AI Pet 🐕 🐈
+
+### Research Purpose & Background 🐶
+<div align="center">
+  <img width="638" alt="image" src="https://github.com/gachon-graduation-project/AI_pet/assets/105128163/a4bac80e-a8e3-41d6-85f9-2b2b797845c5">
+
+</div>
+
+Research Objective: Development of a Personalized AI PET
+
+1. Enhance emotion recognition
+2. Achieve more natural interactions
+3. Develop a personalized system
+
+The primary goal of the research is to build an advanced AI PET based on these three pillars.
 
 ***
+
+
+### Implemetation 🛠️
+<div align ="center">
+<img width="603" alt="image" src="https://github.com/gachon-graduation-project/AI_pet/assets/105128163/56f9b7ac-59fc-4d11-9abb-1b9e59d7679f">
+</div>
+
+This is the actual design of our model.
+
+Technologies used:
+**1. Emotion recognition model**
+   - OpenCV
+   - ResNet
+
+**2. Hand recognition model**
+   - YOLOv5
+
+**3. Reinforcement learning model**
+   - Target and policy network
+   - Replay memory
+
+**4. Action queue**
+
+**5. Raspberry Pi**
+
+The development was carried out using these technologies.
+
+
+
+***
+ 
+### Publication 📑
+<div align="center">
+<img width="394" alt="image" src="https://github.com/gachon-graduation-project/AI_pet/assets/105128163/91032ba2-6fcc-4fc5-850d-e39d203125a5">
+</div>
+
+We validated our personalized AI PET by developing an AI PET system and documenting it in an academic journal. After journal verification, we presented our work in person at the ASK 2024 academic conference.
+
+We gained recognition for our expertise by writing a paper on the AI PET project and presenting it at an academic conference.
+This paper served as a crucial document to demonstrate the reliability of the product and was utilized in our marketing strategy.
+Through this, we are building trust with customers and the market, preparing for effective marketing.
+
+***
+
+### Production evaluation and Improvement 👩‍💻
+
+
+**Production Evaluation**
+<div align ="center">
+<img width="1013" alt="image" src="https://github.com/gachon-graduation-project/AI_pet/assets/105128163/82b36e31-fe14-4ea2-bcc6-c28b060de6dd">
+</div>
+
+**Customer Feedback Analysis**
+
+- Positive Feedback: Accurate emotion recognition, natural interactions, personalized responses.
+- Negative Feedback: Complex initial setup, short battery life, high price.
+
+**Competitor Product Comparison**
+
+- Cozmo: Limited emotion recognition and interaction.
+- Joy for All: Limited personalization and emotion recognition.
+- Jeromi: Unnatural interactions.
+
+**User-customized Part**
+
+- Recognizes and interacts as a personalized pet.
+
+**Server Communication**
+
+- Improved speed and reduced delay for natural interaction.
+
+<div align = "center">
+<img width="1016" alt="image" src="https://github.com/gachon-graduation-project/AI_pet/assets/105128163/f743f66b-976e-4ed6-90be-746e57f101fa">
+</div>
+
+
+***
+
+### Implementation 🧑‍💻
+
+Recognition Owner Improvement
+
+<div align ="center">
+<img width="418" alt="image" src="https://github.com/gachon-graduation-project/AI_pet/assets/105128163/1a07f131-fadb-4156-9707-71cf0da590c9">
+
+**Code for moving backward when no owner's face is detected**
+</div>
+
+<div align ="center">
+<img width="396" alt="image" src="https://github.com/gachon-graduation-project/AI_pet/assets/105128163/6878f717-9561-45c0-89f8-ab8c68162ceb">
+
+**Code for moving backward when encountering a stranger**
+</div>
+
+<div align = "center">
+<img width="533" alt="image" src="https://github.com/gachon-graduation-project/AI_pet/assets/105128163/47196fd6-4ef8-4c9e-907b-86b0a0de349c">
+
+
+**Code for identifying faces as strangers when the owner's face is detected**
+
+
+</div>
+
+
+***
+
+### Conclusion ✅
+
+- Successfully developed an AI PET with advanced emotion recognition and personalized interactions.
+
+- Provides significant emotional support and demonstrates AI’s potential in enhancing well-being.
+
+- Future improvements and market expansion will drive further innovation and adoption.
+
+
+### Future Works ✅
+
+
+**Technical Enhancements**
+
+- Improve battery life
+- Optimize AI for faster, accurate responses
+
+**Customer Engagement**
+
+- Establish continuous user feedback loop
+- Create user community platform
+
+**Market Expansion**
+
+- Target international markets
+- Collaborate with healthcare providers and wellness centers
+
+**Marketing and Promotion**
+
+- Launch targeted campaigns
+- Increase social media presence with real-life user stories
+
+
+
+***
+
