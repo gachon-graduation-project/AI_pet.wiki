@@ -8,9 +8,9 @@
 
 Research Objective: Development of a Personalized AI PET
 
-1. Enhance emotion recognition
-2. Achieve more natural interactions
-3. Develop a personalized system
+**1. Enhance emotion recognition**
+**2. Achieve more natural interactions**
+**3. Develop a personalized system**
 
 The primary goal of the research is to build an advanced AI PET based on these three pillars.
 
