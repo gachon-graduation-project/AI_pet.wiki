@@ -120,7 +120,7 @@ Recognition Owner Improvement
 
 <img width="425" alt="image" src="https://github.com/gachon-graduation-project/AI_pet/assets/105128163/2a0996a2-9124-41ad-be07-6f37309f5158">
 
-Used 10 epochs for the training.
+Result : The ability to distinguish between an owner and a stranger is observable.
 </div>
 
 
