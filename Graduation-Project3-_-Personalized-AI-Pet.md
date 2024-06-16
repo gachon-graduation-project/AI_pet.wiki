@@ -101,23 +101,25 @@ Through this, we are building trust with customers and the market, preparing for
 Recognition Owner Improvement
 
 <div align ="center">
-<img width="418" alt="image" src="https://github.com/gachon-graduation-project/AI_pet/assets/105128163/1a07f131-fadb-4156-9707-71cf0da590c9">
+<img width="425" alt="image" src="https://github.com/gachon-graduation-project/AI_pet/assets/94896197/ca2ffacd-879d-421b-a5cf-12b4c8cc24b1">
 
 **Code for moving backward when no owner's face is detected**
 </div>
 
-<div align ="center">
-<img width="396" alt="image" src="https://github.com/gachon-graduation-project/AI_pet/assets/105128163/6878f717-9561-45c0-89f8-ab8c68162ceb">
+<div align = "center">
+<img width="425" alt="image" src="https://github.com/gachon-graduation-project/AI_pet/assets/94896197/02e06e66-9e66-4a45-945b-81c38766b077">
+
+
+**Code for identifying faces as strangers when the owner's face is detected**
+</div>
+
+<div align = "center">
+<img width="425" alt="image" src="https://github.com/gachon-graduation-project/AI_pet/assets/94896197/f070cde7-8617-48bb-8396-56a11c48402d">
 
 **Code for moving backward when encountering a stranger**
 </div>
 
 <div align = "center">
-<img width="533" alt="image" src="https://github.com/gachon-graduation-project/AI_pet/assets/105128163/47196fd6-4ef8-4c9e-907b-86b0a0de349c">
-
-
-**Code for identifying faces as strangers when the owner's face is detected**
-
 <img width="425" alt="image" src="https://github.com/gachon-graduation-project/AI_pet/assets/105128163/2a0996a2-9124-41ad-be07-6f37309f5158">
 
 Result : The ability to distinguish between an owner and a stranger is observable.
