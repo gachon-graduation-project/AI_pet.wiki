@@ -47,8 +47,11 @@ The development was carried out using these technologies.
 ***
  
 ### Publication 📑
+
 <div align="center">
-<img width="394" alt="image" src="https://github.com/gachon-graduation-project/AI_pet/assets/105128163/91032ba2-6fcc-4fc5-850d-e39d203125a5">
+<img width="591" alt="image" src="https://github.com/gachon-graduation-project/AI_pet/assets/105128163/4aaada79-c3ca-4bd5-a45e-2e52b0245366">
+<img width="585" alt="image" src="https://github.com/gachon-graduation-project/AI_pet/assets/105128163/ccb65d79-0c1a-4853-984f-8dc32f335485">
+
 </div>
 
 We validated our personalized AI PET by developing an AI PET system and documenting it in an academic journal. After journal verification, we presented our work in person at the ASK 2024 academic conference.
@@ -87,7 +90,7 @@ Through this, we are building trust with customers and the market, preparing for
 - Improved speed and reduced delay for natural interaction.
 
 <div align = "center">
-<img width="1016" alt="image" src="https://github.com/gachon-graduation-project/AI_pet/assets/105128163/f743f66b-976e-4ed6-90be-746e57f101fa">
+<img width="867" alt="image" src="https://github.com/gachon-graduation-project/AI_pet/assets/105128163/d8a7dde1-e57a-4f33-82b0-3b3666f360b2">
 </div>
 
 
@@ -115,7 +118,9 @@ Recognition Owner Improvement
 
 **Code for identifying faces as strangers when the owner's face is detected**
 
+<img width="425" alt="image" src="https://github.com/gachon-graduation-project/AI_pet/assets/105128163/2a0996a2-9124-41ad-be07-6f37309f5158">
 
+Used 10 epochs for the training.
 </div>
 
 
